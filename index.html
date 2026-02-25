@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Valentine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" id="card" aria-live="polite">
+    <div class="bg-hearts" aria-hidden="true"></div>
+
+    <h1 id="title">Soricel... vrei sa fii Valentine-ul meu? 💖</h1>
+    <p class="sub" id="sub">
+      Din partea lui ursulet. Si da... gogosica, iti promit: inel mare si un rover 🫶
+    </p>
+
+    <div class="btns" id="btns">
+      <button id="yes" class="btn yes">DA 💘</button>
+      <button id="no" class="btn no">NU 🙃</button>
+    </div>
+<img
+  class="gif"
+  src="https://media1.tenor.com/m/e7S1Y510BSEAAAAd/bubu-dudu-valentine%27s-day-happy-valentine%27s-day-bubu.gif"
+  alt="bubu dudu valentine gif"
+/>
+    <section class="result hidden" id="result">
+      <div class="big">YEEEEES!!! 🥰</div>
+      <div class="msg">
+        Soricel, ai zis DA! <br/>
+        Ursulet e fericit rau. <br/>
+        Gogosica... pregateste-te: inel mare + rover + iubire infinita. 💍🚗💖
+      </div>
+      <button id="again" class="btn again">inca o data</button>
+    </section>
+
+    <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
